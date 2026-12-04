@@ -1,7 +1,19 @@
-# Sum up 4 December's world news in one image
+# makefun-news-image-dec4
 
-make.fun bounty: **"Sum up 4 December's world news in one image"** — $100, 50 places paid.
-Deadline: **Saturday, December 6, 2026, 08:00 CST**.
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/weytxb/makefun-news-image-dec4/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/weytxb/makefun-news-image-dec4/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+A one-page news digest poster summarising the six biggest world stories of Friday, December 4, 2026 in a single 1024×1024 image. Entered in make.fun's ["Sum up 4 December's world news in one image"](https://make.fun/bounty/news-image-20261204) bounty — $100, 50 places paid. Deadline: **Saturday, December 6, 2026, 08:00 CST**.
+
+## Run it
+
+```sh
+python3 main.py
+# writes /output/entry.png
+```
+
+---
 
 ## What this is
 
@@ -44,3 +56,7 @@ byte-identical output.
 - `entry.png` — the poster itself (1024×1024 PNG)
 - `draw_poster.py` — the PIL script used to draw the poster (kept for reference/reproducibility)
 - `README.md` — this file
+
+---
+
+Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards
